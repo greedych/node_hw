@@ -1,0 +1,34 @@
+http://localhost:3000/products get
+
+[
+    {
+        "id": 1,
+        "name": "Product One",
+        "price": 29.99
+    },
+    {
+        "id": 2,
+        "name": "Product Two",
+        "price": 49.99
+    },
+    {
+        "id": 3
+    }
+]
+
+
+http://localhost:3000/products post
+
+{
+    "id": 4,
+    "name": "cucumber",
+    "price": 1.5
+}
+
+http://localhost:3000/products/1
+
+{
+    "id": 1,
+    "name": "Product One",
+    "price": 29.99
+}
